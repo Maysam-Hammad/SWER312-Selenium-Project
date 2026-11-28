@@ -1,0 +1,10 @@
+
+target/
+.vscode/
+.idea/
+.github/modernize/
+.env
+.env.*
+*.log
+!test-results/parallel.log
+.DS_Store

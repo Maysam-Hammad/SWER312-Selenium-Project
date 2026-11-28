@@ -1,0 +1,3 @@
+caseId,email,password,expectedStatus,expectedMessage
+invalid,invalid-user@example.com,WrongPass999,error,Your email or password is incorrect!
+valid,${TEST_EMAIL},${TEST_PASSWORD},success,${TEST_USERNAME}
